@@ -1,0 +1,29 @@
+۱. به‌روزرسانی Mirror List
+sudo pacman-mirrors --fasttrack
+
+۲. آپدیت کامل سیستم
+sudo pacman -Syyu
+
+۳. نصب درایورهای سخت‌افزاری (گرافیک)
+sudo mhwd -a pci nonfree 0300
+
+۴. مدیریت هسته لینوکس
+mhwd-kernel -li
+
+۵. نصب یک کرنل جدید
+sudo mhwd-kernel -i linux66
+
+۶. جستجو در AUR با Pamac
+pamac search -a <package-name>
+
+۷. نصب پکیج از AUR
+pamac build <package-name-from-aur>
+
+۸. حذف کامل یک پکیج و وابستگی‌های آن
+sudo pacman -Rsn <package-name>
+
+۹. پاک‌سازی کش پکیج‌ها
+sudo paccache -r
+
+۱۰. مشاهده پکیج‌های یتیم (Orphans)
+pacman -Qdtq
